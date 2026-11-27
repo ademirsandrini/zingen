@@ -1,0 +1,6 @@
+{
+  "vim.handleKeys": {
+    "<C-c>": false,
+    "<C-x>": false
+  }
+}
