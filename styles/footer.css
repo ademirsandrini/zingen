@@ -20,10 +20,10 @@ footer {
   }
 
   & .title {
+    color: var(--brand-color-primary);
     font-size: 0.75rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--brand-color-primary);
   }
 
   & .bottom {
@@ -40,8 +40,8 @@ footer {
 
   @media (min-width: 80em) {
     .container {
-      padding-inline: 0;
       padding-bottom: 2rem;
+      padding-inline: 0;
     }
 
     & .top {

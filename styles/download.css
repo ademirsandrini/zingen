@@ -1,19 +1,19 @@
 #download {
   .card {
-    padding: 3rem 1.5rem 15rem;
     position: relative;
+    padding: 3rem 1.5rem 15rem;
 
     & > img {
-      width: 14.5rem;
       position: absolute;
-      bottom: 0;
+      width: 14.5rem;
       right: -3.5rem;
+      bottom: 0;
     }
   }
 
   .buttons {
-    flex-wrap: wrap;
     margin-top: 2rem;
+    flex-wrap: wrap;
   }
 
   @media (min-width: 80em) {

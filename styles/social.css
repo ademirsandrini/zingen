@@ -2,8 +2,8 @@ a.social {
   --bg-img: "";
 
   display: block;
-  width: 1.5rem;
   height: 1.5rem;
+  width: 1.5rem;
 
   background-image: var(--bg-img);
   -webkit-background-clip: initial;

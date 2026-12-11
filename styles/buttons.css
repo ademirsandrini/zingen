@@ -2,21 +2,18 @@
   --btn-bg-color: var(--text-color-primary);
   --btn-color: var(--bg-color);
 
-  display: flex;
   align-items: center;
+  display: flex;
   justify-content: center;
   width: fit-content;
 
-  border: 0;
-  border-radius: 0.5rem;
-
   font: var(--fw-md) var(--fs-base)/1.5rem var(--ff-sans);
 
-  cursor: pointer;
-
   background: var(--btn-bg-color);
+  border: 0;
+  border-radius: 0.5rem;
   color: var(--btn-color);
-
+  cursor: pointer;
   transition: background 0.3s ease, color 0.3s ease;
 }
 
