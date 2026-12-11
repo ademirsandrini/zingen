@@ -10,7 +10,7 @@ O projeto é estático e não requer instalação de dependências. Na raiz do p
 python3 -m http.server 8000
 ```
 
-Depois, acesse <http://localhost:8000>.
+Depois, acesse ademirsandrini.github.io/zingen/.
 
 ## Tecnologias
 
